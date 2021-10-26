@@ -25,3 +25,12 @@ https://liginc.co.jp/248864
 * 例: `feature/xxx-add-about-page`
 
 `main`, `develop`, `hotfix` に直接 push してはいけません。基本的に触って良いのは `feature/自分のGitHub名_*` ブランチだけ
+
+## firebase
+コンソール
+https://console.firebase.google.com/u/0/project/trivia-project-4b4fd/overview?pli=1
+
+### 立ち上げコマンド
+`sudo npm install -g firebase-tools`
+`firebase login   // Googleアカウントでログイン`
+`firebase init    // 各種設定`
