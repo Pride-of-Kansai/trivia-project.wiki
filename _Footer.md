@@ -20,7 +20,7 @@ https://liginc.co.jp/248864
 
 `feature/自分のGitHub名-*`
 * 開発にはここを用いる。
-* 必ず develop から分岐し、develop にマージする。
+* 必ず `develop` から分岐し、`develop` にマージする。
 * `*`は開発するものを簡易的に記入。
 * 例: `feature/xxx-add-about-page`
 
