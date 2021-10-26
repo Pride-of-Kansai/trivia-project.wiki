@@ -3,7 +3,7 @@
 ## 画面遷移図 & 機能設計図
 https://www.figma.com/file/iH5A4okV5ItpxDpk10lm0C/Trivia-Copy?node-id=0%3A1
 
-## Dockerブランチルール
+## gitブランチルール
 参考：git-flow作成方法
 https://liginc.co.jp/248864
 
